@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_gestage_lmp_estimation",
+  "source_file": "chase_GestationalAge_macro.sas",
+  "source_blob_sha": "37ba6aaa69df3fda19682982dd7837fdc7b81d8c",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "GA Step 1 LMP estimation. Two mock datasets shaped to match the upstream macro's pregs and AnyGAEnc inputs. Exercises the PROC SQL inner join + BETWEEN range + CASE-expression LMP-back-dating computation, including the f/up adjustment for encounters happening after pregnancy outcome."
+}

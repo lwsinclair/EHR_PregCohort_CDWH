@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_alg1_hierarchy",
+  "source_file": "Chase_step1b_AssignOutcome_Algorithm1.sas",
+  "source_blob_sha": "1776732b605a4321c88cea44d0ddaa999069e9fd",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "Algorithm 1 hierarchy-based outcome assignment. Mocked conc/disc input rows using the same 14-column shape the upstream script reads from %SplitConcordant output. Hierarchy walk + outcome-class lookup mirror the upstream logic exactly; the only adaptation is using a parallel _temporary_ name array instead of VNAME(hier(i))."
+}

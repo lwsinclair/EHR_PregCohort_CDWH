@@ -1,0 +1,9 @@
+Outcome groups classified by evidence type
+
+  Obs               OUTCOME  CODETYPE  CODE_KIND  HAS_EVIDENCE
+    1  Live_Birth_Singleton  100       DX         Yes
+    2  Stillbirth            010       PR         Yes
+    3  Spontaneous_Abortion  001       RX         Yes
+    4  Ectopic/Molar         100       DX         Yes
+    5  Induced_Abortion      003       RX         003
+

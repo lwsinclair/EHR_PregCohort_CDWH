@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_alg3_delivery_check",
+  "source_file": "Chase_step1b_AssignOutcome_Algorithm3.sas",
+  "source_blob_sha": "9978b1f515675e58d26a4e6af1a70e9b0b519b5b",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "Algorithm 3's delivery-procedure check: if a delivery procedure code is present, walk through the 5 delivery outcome columns (LBM/LBS/MLS/SB/UDL) and check concordance per Table 1. The full IF/THEN/ELSE cascade and the $outcdpr format are the upstream code verbatim — applied to 6 mock discordant outcome groups."
+}

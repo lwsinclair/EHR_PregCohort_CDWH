@@ -1,0 +1,22 @@
+Algorithm 3: delivery procedure / outcome concordance check
+
+  Obs  DELIVERY  LBM  LBS  MLS   SB  UDL  DISCORDANT3  DISC_OUTPOT3
+    1  110       110  000  000  000  000            1  PRD-LBM
+    2  110       110  000  000  010  000            2  PRD-Dsc
+    3  110       000  110  000  000  100            1  PRD-LBS
+    4  010       000  000  000  100  010            1  PRD-SB
+    5  000       000  000  000  000  000            3  PRD-Not
+    6  000       000  000  000  000  000            3  PRD-Not
+
+Algorithm 3 discordance categories
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+DISC_OUTPOT3    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+PRD-Dsc                 1     16.67            1        16.67
+PRD-LBM                 1     16.67            2        33.33
+PRD-LBS                 1     16.67            3        50.00
+PRD-Not                 2     33.33            5        83.33
+PRD-SB                  1     16.67            6       100.00

@@ -1,0 +1,27 @@
+Encounters exploded into one row per ICD-10 diagnosis code
+
+  Obs  PATIENT_DEID  ENC_DEID     CODE  SOURCE  VERSION  CODETYPE  POSITION
+    1          1001      5001  Z3A.08   hb      icd10    dx10             1
+    2          1001      5001  O03.1    hb      icd10    dx10             2
+    3          1001      5002  Z34.91   hb      icd10    dx10             1
+    4          1002      5003  O00.1    hb      icd10    dx10             1
+    5          1002      5003  Z3A.20   hb      icd10    dx10             2
+    6          1002      5003  O09.522  hb      icd10    dx10             3
+
+Code source breakdown
+
+                                                   The FREQ Procedure
+
+Controlling for SOURCE=hb
+
+Table of VERSION by CODETYPE
+
+VERSION |      dx10 |      Total
+--------+-----------+-----------
+icd10   |         6 |          6
+        |    100.00 |     100.00
+        |    100.00 |     100.00
+        |    100.00 |     100.00
+--------+-----------+-----------
+Total   |         6 |          6
+

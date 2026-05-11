@@ -1,0 +1,27 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA allicd
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote allicd (7 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table women_ids created.
+NOTE: Table women_demog created.
+NOTE: Macro variable WOMENCNT = 3
+NOTE: Table women_diag_proc created.
+NOTE: PROC SQL statement used.
+NOTE: womencnt = 3
+NOTE: PROC PRINT data=women_ids
+
+NOTE: PROC PRINT completed: 3 observations printed, 1 variables
+NOTE: PROC PRINT data=women_demog
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables

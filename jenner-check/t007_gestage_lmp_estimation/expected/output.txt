@@ -1,0 +1,6 @@
+GA Step 1: LMP estimates from in-window gestational-age encounters
+
+  Obs  PATIENT_DEID  DT_INDEXPRENATAL   DT_GAPREG    DT_GAENC  GESTATIONAL_AGE_DAYS  DAYS_PREGTOGAENC      DT_LMP
+    1          1001        01/02/2023  10/11/2023  10/09/2023                   273                 2  01/09/2023
+    2          1002        03/14/2023  11/25/2023  11/22/2023                   259                 3  03/08/2023
+

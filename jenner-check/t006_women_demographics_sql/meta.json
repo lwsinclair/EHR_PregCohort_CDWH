@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_women_demographics_sql",
+  "source_file": "chase_0_prep_importmarchdata.sas",
+  "source_blob_sha": "c783974b46a66741cfe59681034e6778ae0b499b",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "The PROC SQL block from Step 0 prep that builds the cohort scaffolding tables (women_ids, women_demog, women_diag_proc) and counts distinct patients into a macro variable. Mock all-ICD encounters built to the column shape the SQL block reads. Uses SELECT DISTINCT, COUNT(DISTINCT), SELECT INTO :macro_var, and the DROP= dataset option inside a FROM clause."
+}

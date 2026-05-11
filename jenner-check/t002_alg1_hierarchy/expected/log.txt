@@ -1,0 +1,37 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $outclass defined (10 ranges).
+NOTE: DATA conc_outcomes
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote conc_outcomes (4 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA disc_outcomes
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote disc_outcomes (2 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA outcomes_alg1
+
+
+NOTE: Read 4 rows from conc_outcomes.
+NOTE: Read 6 rows from disc_outcomes.
+NOTE: Wrote outcomes_alg1 (6 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=outcomes_alg1
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables

@@ -1,0 +1,10 @@
+Table 1 concordance flag applied to outcome pairs
+
+  Obs  PATIENT_DEID  CONCORDANT  OUTCOME_CONCORDANT  OUTCOME_CONCORDANT_CODETYPE
+    1          1001           1  LBM                 110
+    2          1002           0  not
+    3          1003           1  SAB                 110
+    4          1004           1  SAB                 110
+    5          1005           1  IAB                 110
+    6          1006           1  EM                  110
+

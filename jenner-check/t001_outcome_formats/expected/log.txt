@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $outabbr defined (11 ranges).
+NOTE: FORMAT $outclass defined (10 ranges).
+NOTE: FORMAT $outcyn defined (8 ranges).
+NOTE: FORMAT $outcd defined (16 ranges).
+NOTE: DATA pregnancy_outcomes
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote pregnancy_outcomes (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA classify
+
+
+NOTE: Read 5 rows from pregnancy_outcomes.
+NOTE: Wrote classify (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=classify
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-05-11T22:33:13+07:00",
+  "_captured_run_id": "r_019e17ab819d7d628db0466348eb19a3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote icd10_encs (4 rows, 4 columns).",
+    "NOTE: Wrote exploded (6 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

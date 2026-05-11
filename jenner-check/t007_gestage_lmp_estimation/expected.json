@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-05-11T22:37:07+07:00",
+  "_captured_run_id": "r_019e17af1b737aa1bb265d8fa73e2842",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote pregs (3 rows, 11 columns).",
+    "NOTE: Wrote ga_encs (6 rows, 5 columns).",
+    "NOTE: Table AnyGAEnc created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

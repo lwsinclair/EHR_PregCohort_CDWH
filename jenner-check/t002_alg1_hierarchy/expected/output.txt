@@ -1,0 +1,10 @@
+Algorithm 1: pregnancy outcomes assigned from hierarchy
+
+  Obs  OUTCOME_ASSIGNED1  OUTCOME_ASSIGNED_CODETYPE1  OUTCOME_CLASS_ASSIGNED1  DISCORDANT1
+    1  LBS                110                         Delivery                           0
+    2  SAB                100                         Abortion                           0
+    3  IAB                100                         Abortion                           0
+    4  EM                 100                         Ectopic                            0
+    5  LBM                110                         Delivery                           1
+    6  SAB                100                         Abortion                           1
+

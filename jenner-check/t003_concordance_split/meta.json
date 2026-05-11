@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_concordance_split",
+  "source_file": "chase_step1b_AssignAllConcordanceFlagMacro.sas",
+  "source_blob_sha": "79444684a7e5f39a9461dfe2adbdb21eeac30b98",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "The %conctbl macro, applied to a small mock outcome-group dataset that mirrors the columns the macro reads. Demonstrates Table 1 concordance pairings (LBM/UDL, LBS/UDL, MLS/UDL, SB/UDL, SAB/UAB, IAB/UAB, EM/AEM) and the codetype-merge logic via SUBSTR + MAX + CAT."
+}

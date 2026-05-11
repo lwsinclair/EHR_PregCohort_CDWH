@@ -1,0 +1,15 @@
+women_ids (distinct patient_deid)
+
+  Obs  PATIENT_DEID
+    1          1001
+    2          1002
+    3          1003
+
+women_demog (distinct demographic combinations)
+
+  Obs  PATIENT_DEID  MOM_AGE_AT_ENC  MOM_MARITAL_STATUS  MOM_RACETH  INSURANCE
+    1          1001              28  M                   NH-White    Medicaid
+    2          1002              31  S                   NH-Black    Medicare
+    3          1002              31  S                   NH-Black    Private
+    4          1003              24  M                   NH-Asian    Private
+

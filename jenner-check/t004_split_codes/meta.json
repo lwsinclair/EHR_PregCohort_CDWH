@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_split_codes",
+  "source_file": "chase_0_prep_importmarchdata.sas",
+  "source_blob_sha": "c783974b46a66741cfe59681034e6778ae0b499b",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "The %split macro from Step 0 prep — explodes a pipe-delimited code-list column into one row per ICD-10 code. Mock encounters built to match the column shape the macro reads (patient_deid, enc_deid, mom_diag_icd10_hb_all, mom_diag_icd10_hb_flag). Exercises the same SCAN/DO UNTIL/OUTPUT pattern the upstream script uses for hospital-billing, physician-billing, CPT, and HCPCS code-lists."
+}

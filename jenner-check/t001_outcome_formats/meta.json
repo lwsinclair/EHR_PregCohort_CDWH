@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_outcome_formats",
+  "source_file": "chase_Step0_FormatStatements.sas",
+  "source_blob_sha": "3b51983791eeccc82053b58e464106c12ccaa77c",
+  "source_commit": "d909aad36e2bb615b6fbee4b6f39e0294a08f5e3",
+  "tier": "real_data",
+  "notes": "Pure PROC FORMAT script defining the outcome-coding vocabulary used throughout the pregnancy algorithm (LBM/LBS/MLS/SB/UDL/SAB/IAB/UAB/EM/AEM and the three-digit DX/PR/RX evidence codetype). Original Step 0 file applied to 5 representative outcome rows via PUT() to demonstrate the format library round-trips."
+}
